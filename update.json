@@ -1,8 +1,8 @@
 {
-  "versionCode": 110,
-  "versionName": "2.8.10",
-  "url": "https://github.com/Ullas789/monopoly-releases/releases/download/v2.8.10/monopoly-2.8.10.apk",
-  "sha256": "0ad18a2443cab3f739f484efe1a7922c8fc2ec1f520e311951f541f41a06a511",
-  "notes": "Monopoly Vault 2.8: Built by U signature on the opening screen, one profile, card editor guide, no auction timer by default, starting cash from the board's prices, the keyboard no longer hides the trade note",
-  "publishedAt": "2026-11-07T11:19:16.987Z"
+  "versionCode": 111,
+  "versionName": "2.9.11",
+  "url": "https://github.com/Ullas789/monopoly-releases/releases/download/v2.9.11/monopoly-2.9.11.apk",
+  "sha256": "c2a61fc6a6fa331ef0ff6a9da16f9b7d9e845e0ef67d06798410a32612d337f3",
+  "notes": "Monopoly Vault 2.9: your theme from the first frame, a guided first game, results and game history, sound and vibration settings, colour-blind help, local rooms only, every screen size, security fixes",
+  "publishedAt": "2026-11-27T19:58:35.851Z"
 }
