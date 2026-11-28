@@ -1,8 +1,8 @@
 {
-  "versionCode": 111,
-  "versionName": "2.9.11",
-  "url": "https://github.com/Ullas789/monopoly-releases/releases/download/v2.9.11/monopoly-2.9.11.apk",
-  "sha256": "c2a61fc6a6fa331ef0ff6a9da16f9b7d9e845e0ef67d06798410a32612d337f3",
-  "notes": "Monopoly Vault 2.9: your theme from the first frame, a guided first game, results and game history, sound and vibration settings, colour-blind help, local rooms only, every screen size, security fixes",
-  "publishedAt": "2026-11-27T19:58:35.851Z"
+  "versionCode": 112,
+  "versionName": "2.10.12",
+  "url": "https://github.com/Ullas789/monopoly-releases/releases/download/v2.10.12/monopoly-2.10.12.apk",
+  "sha256": "aad39758a8fa2cd9bd882455022ca43628a9d3aaa7c021806a1890d838edd762",
+  "notes": "2.10 is signed with a new key, so this phone needs one reinstall: in Saved games tap File on each game to keep, uninstall, install 2.10 from github.com/Ullas789/monopoly-releases, then Load from file. New: fair-play check, room keys stay on your phone, What's new.",
+  "publishedAt": "2026-11-28T06:48:39.145Z"
 }
