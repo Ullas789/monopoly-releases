@@ -1,8 +1,8 @@
 {
-  "versionCode": 114,
-  "versionName": "2.10.14",
-  "url": "https://github.com/Ullas789/monopoly-releases/releases/download/v2.10.14/monopoly-2.10.14.apk",
-  "sha256": "5290a92498725bfa31292d88caae9a13cb352eb5e4cd7cc5f379751aaea35d1c",
-  "notes": "Monopoly Vault 2.10: a What's new page, a fair-play check for room games and private room keys. From 2.9 or earlier, install once by hand: in Saved games tap File on each game, uninstall, install 2.10 from github.com/Ullas789/monopoly-releases, then Load from file.",
-  "publishedAt": "2026-11-28T09:53:41.514Z"
+  "versionCode": 116,
+  "versionName": "2.11.16",
+  "url": "https://github.com/Ullas789/monopoly-releases/releases/download/v2.11.16/monopoly-2.11.16.apk",
+  "sha256": "207914321bfa6fdc08f3c077baf8020d5e6106ee42a071370444cea496ae36fa",
+  "notes": "Monopoly Vault 2.11: Back now asks \"Leave this game?\" in the middle of a game. Keep playing stays; Leave saves the game for Continue on Home. From 2.9 or earlier, install once by hand from github.com/Ullas789/monopoly-releases.",
+  "publishedAt": "2026-11-28T15:55:33.970Z"
 }
