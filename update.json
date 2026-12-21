@@ -1,8 +1,8 @@
 {
-  "versionCode": 116,
-  "versionName": "2.11.16",
-  "url": "https://github.com/Ullas789/monopoly-releases/releases/download/v2.11.16/monopoly-2.11.16.apk",
-  "sha256": "207914321bfa6fdc08f3c077baf8020d5e6106ee42a071370444cea496ae36fa",
-  "notes": "Monopoly Vault 2.11: Back now asks \"Leave this game?\" in the middle of a game. Keep playing stays; Leave saves the game for Continue on Home. From 2.9 or earlier, install once by hand from github.com/Ullas789/monopoly-releases.",
-  "publishedAt": "2026-11-28T15:55:33.970Z"
+  "versionCode": 117,
+  "versionName": "2.12.17",
+  "url": "https://github.com/Ullas789/monopoly-releases/releases/download/v2.12.17/monopoly-2.12.17.apk",
+  "sha256": "fd8dc72299f4ec3ae8c502b0e1f781679d877f26753996bbcc1bc993eb8afa45",
+  "notes": "Monopoly Vault 2.12: voice chat and group chat in local rooms, auctions that never wait for a player who has gone, and leaving a room game hands everything back to the bank. Everyone in a room needs 2.12. From 2.9 or earlier, install once by hand.",
+  "publishedAt": "2026-12-21T09:57:25.160Z"
 }
