@@ -1,8 +1,8 @@
 {
-  "versionCode": 117,
-  "versionName": "2.12.17",
-  "url": "https://github.com/Ullas789/monopoly-releases/releases/download/v2.12.17/monopoly-2.12.17.apk",
-  "sha256": "fd8dc72299f4ec3ae8c502b0e1f781679d877f26753996bbcc1bc993eb8afa45",
-  "notes": "Monopoly Vault 2.12: voice chat and group chat in local rooms, auctions that never wait for a player who has gone, and leaving a room game hands everything back to the bank. Everyone in a room needs 2.12. From 2.9 or earlier, install once by hand.",
-  "publishedAt": "2026-12-21T09:57:25.160Z"
+  "versionCode": 118,
+  "versionName": "2.13.18",
+  "url": "https://github.com/Ullas789/monopoly-releases/releases/download/v2.13.18/monopoly-2.13.18.apk",
+  "sha256": "4a670b2af7183494fe00e22847b6e307bd1351dea2a4a76d0d298c65f98b260f",
+  "notes": "Monopoly Vault 2.13: type any starting cash and the bank-loan terms in a local room, a room chat that stays above the keyboard, and a laptop in the room can listen and leave the voice chat with one tap. From 2.9 or earlier, install once by hand.",
+  "publishedAt": "2026-12-21T14:50:41.723Z"
 }
